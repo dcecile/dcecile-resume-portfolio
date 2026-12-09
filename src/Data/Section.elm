@@ -9,6 +9,4 @@ type alias SectionData a =
         , name : String
         , portfolioIconBackground : IconBackground
         , detailsNoun : String
-        , portfolioIntro : String
-        , portfolioOutro : Maybe String
     }

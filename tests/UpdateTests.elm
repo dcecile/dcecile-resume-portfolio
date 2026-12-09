@@ -28,7 +28,7 @@ findDetailsItemTests =
                 |> List.map
                     (\item ->
                         ( item.name
-                        , item.points
+                        , (item.intro :: item.points)
                             |> List.concatMap (MarkedString.transform (always []) List.singleton)
                             |> List.concat
                             |> Set.fromList

@@ -1,7 +1,7 @@
 module View.Intro exposing (viewIntro)
 
 import Assets exposing (Assets)
-import Css exposing (alignItems, alignSelf, bold, center, color, em, fontSize, fontWeight, left, lineHeight, marginBottom, marginTop, maxWidth, normal, num, opacity, position, relative, textAlign, zero)
+import Css exposing (alignItems, alignSelf, bold, center, color, em, fontSize, fontWeight, left, lineHeight, marginBottom, marginTop, maxWidth, normal, num, opacity, position, relative, stretch, textAlign, zero)
 import CssShorthand exposing (displayFlexColumn, marginTopBottom, paddingRightLeft)
 import Data exposing (Data)
 import Html.Styled exposing (Html, div, h1, header, main_, p, span, styled, text)
@@ -137,7 +137,7 @@ viewPoint : String -> Html Msg
 viewPoint introPoint =
     let
         style =
-            [ alignSelf center
+            [ alignSelf stretch
             , textAlign left
             , marginTop zero
             , marginBottom <| em 0.8

@@ -33,7 +33,7 @@ jobs:
 
       - name: Set up pnpm
         run: |
-          curl -fsSL https://pnpm.js.org/pnpm.js | node - add --global pnpm
+          curl -fsSL https://pnpm.js.org/pnpm.js | node - add --global pnpm@7.33.7
           pnpm install --frozen-lockfile
 
       - name: Install deploy key

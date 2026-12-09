@@ -11,7 +11,6 @@ import MarkedString exposing (MarkedString, markedString)
 type alias BasicData =
     { name : String
     , pronouns : String
-    , meetingURL : String
     , emailAddress : String
     , currentLocation : String
     , homepageURL : String
@@ -38,19 +37,17 @@ initBasicData : BasicData
 initBasicData =
     { name = "Dan Cecile"
     , pronouns = "he/him"
-    , meetingURL = "https://calendly.com/dancecile/virtual-30"
     , emailAddress = "dancecile@gmail.com"
     , currentLocation = "Canada (remote, Eastern Time)"
     , homepageURL = homepageURL
-    , tagline = "Senior Full-Stack Software Engineer"
+    , tagline = "Senior Software Engineer: Systems & Product"
     , portfolioIntroPoints =
-        [ "I have more than 14 years of experience making high quality software. This includes expertise in a wide variety of technologies, but I’m always open to learning new programming languages, frameworks, and services. And regardless of the tech stack, I maintain an emphasis on software engineering best practices and effective communication."
-        , "In my projects, I take ambiguous problem definitions, and work with stakeholders to develop innovative and practical solutions. It’s an iterative process that includes structured brainstorming, successive refinement, frequent releases, and regular check-ins. For quality control along the way, I take advantage of continuous integration, code reviews, unit tests, and static analysis. By the time I’m done, I am proud of my work and stakeholders are confident that the problem is solved."
-        , "I look forward to the opportunity to learn, to improve my skills, and to bring positive customer impact. I am committed to mentoring and helping out wherever I can, so that as a team we can grow together and ship some great software."
-        , "Outside of work, I find my bliss spending time with my family, lost in library book stacks, and skating the city on my rollerblades."
+        [ "I’ve been making high quality software for 15+ years. Full-stack web apps, data pipelines, build systems, desktop applications. No matter the programming language, whether it’s Rust or Ruby, good software engineering and effective communication are what make projects succeed."
+        , "All problems in software are ambiguous, and I work closely with stakeholders until a practical solution is fully delivered. For quality, I leverage automated tests, static checks, and strict architecture review. For speed, I’m constantly monitoring and optimizing both local dev and CI processes."
+        , "Let’s ship some great software."
         ]
     , resumeIntro =
-        markedString "I have `14+ years of experience` making high quality software, with an emphasis on best practices and effective communication. I’m dedicated to the success of my team through learning, mentoring, and constant iteration."
+        markedString "`15+ years` building software across web apps, data pipelines, build systems, and desktop apps. Focused on `engineering quality`, `dev & CI speed`, and `clear communication` to deliver practical solutions."
     , quote = ( "“To love the plateau is to love what is most essential and enduring in your life.”", "George Leonard (Mastery)" )
     , sourceURL = sourceURL
     , sourceShortURL = Just "https://git.io/dcecile-resume"

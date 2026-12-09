@@ -223,7 +223,6 @@ viewMain data =
         [ viewIntro data
         , viewTechSkills data
         , viewWork data .resumeItems
-        , viewStartupSkills data
         , viewEducation data
         ]
 
@@ -258,22 +257,6 @@ viewTechSkills data =
             sectionData.items
                 |> filterResumeVisible resumeVariant .visibility
                 |> List.map (\item -> Maybe.withDefault item.name item.shortName)
-    in
-    viewSection sectionData.name
-        [ viewItem
-            [ viewSkillsLine printGreen printPaleGreen skills
-            ]
-        ]
-
-
-viewStartupSkills : Data -> Html Msg
-viewStartupSkills data =
-    let
-        sectionData =
-            data.startup
-
-        skills =
-            sectionData.items
     in
     viewSection sectionData.name
         [ viewItem

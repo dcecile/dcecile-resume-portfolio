@@ -12,7 +12,6 @@ import linkedin from './Icon/linkedin.svg'
 import mail from './Icon/mail.svg'
 import mapPin from './Icon/map-pin.svg'
 import printer from './Icon/printer.svg'
-import twitter from './Icon/twitter.svg'
 import user from './Icon/user.svg'
 import xSquare from './Icon/x-square.svg'
 
@@ -31,7 +30,6 @@ export default {
   mail,
   mapPin,
   printer,
-  twitter,
   user,
   xSquare,
 }

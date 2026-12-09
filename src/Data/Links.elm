@@ -37,18 +37,10 @@ initLinksData =
                 .linkedin
                 "https://www.linkedin.com/in/dancecile/"
                 (Just "https://linkedin.com/in/dancecile")
-
-        twitter =
-            LinksItemData
-                "Twitter"
-                .twitter
-                "https://twitter.com/dancecile"
-                Nothing
     in
     { portfolioItems =
         [ github
         , linkedin
-        , twitter
         ]
     , resumeItems =
         [ linkedin

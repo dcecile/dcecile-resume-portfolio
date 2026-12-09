@@ -28,7 +28,6 @@ type alias IconSource =
     , mail : String
     , mapPin : String
     , printer : String
-    , twitter : String
     , user : String
     , xSquare : String
     }
