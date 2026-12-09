@@ -35,9 +35,9 @@ initWorkData =
         inventoryflow =
             WorkItemData
                 "InventoryFlow"
-                "Oct 2026 to present"
-                "Software Engineer"
-                "October 2026 – Present"
+                "Oct to Dec 2026 (contract)"
+                "Software Engineer (Contract)"
+                "October 2026 – December 2026"
                 [ "Rust / DuckDB / TypeScript"
                 , "data pipelines / performance"
                 ]
@@ -45,7 +45,7 @@ initWorkData =
                 , markedString "Managing catalog build performance and architecture via DAG parallelism and streaming execution"
                 , markedString "Shipping data improvements end-to-end across `TypeScript` storefronts and eBay listings"
                 ]
-                (markedString "I’m a software engineer at InventoryFlow, working on the data pipeline that powersports dealers use to host high quality eBay listings and online storefronts.")
+                (markedString "I’m a contract software engineer at InventoryFlow, working on the data pipeline that powersports dealers use to host high quality eBay listings and online storefronts.")
                 [ markedString "I’m building data ingestion and normalization across dozens of suppliers and millions of parts, with `Rust` and DuckDB"
                 , markedString "I manage data catalog build performance and architecture by leveraging DAG parallelism and streaming execution"
                 , markedString "I ship data improvements end-to-end through `TypeScript` storefront, eBay listing, and DuckDB server updates"
@@ -131,8 +131,8 @@ initWorkData =
                 "December 2009 – January 2018"
                 [ "C# / SQL"
                 ]
-                [ markedString "Developed `C#` hearing instrument manufacturing software with `code reviews`, automated `tests`, and `CI`"
-                , markedString "Optimized `SQL` data analysis queries, built internal dev/QA tools, coordinated releases, and mentored peers"
+                [ markedString "Developed `C#` hearing instrument manufacturing software, built with extensive HW-mocked automated `tests`"
+                , markedString "Used `SQL` daily for prod data analysis, built internal dev/QA tools, coordinated releases, and mentored peers"
                 ]
                 (markedString "I worked with my team at Sonova for 8 years, `making` hearing instrument manufacturing software.")
                 [ markedString "I used `C#` for software implementation and maintenance, and `SQL` + Excel for `analyzing` data"
