@@ -50,7 +50,7 @@ viewDescription =
     styled p
         style
         []
-        [ text "Thanks so much for taking the time to view my portfolio. Want to learn more?" ]
+        [ text "Thanks for reading!" ]
 
 
 viewButton : Html Msg

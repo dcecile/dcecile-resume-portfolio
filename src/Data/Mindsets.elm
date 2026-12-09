@@ -33,74 +33,70 @@ initMindsetsData =
         making =
             MindsetsItemData
                 "making"
-                (markedString "The reason I’m a software developer is because I enjoy making ideas come alive as working software:")
-                [ markedString "At `Meya`, I helped make a chatbot platform in `Python` and `TypeScript`, pushing the boundaries of conversational user experience and striving to provide an excellent developer experience"
-                , markedString "At `Sonova`, I made manufacturing software in `C#`—by listening for details hidden behind rough wishes, then building solutions to fit the needs and the context"
-                , markedString "With `Off-Grid Orcs`, I created an HTML Canvas `Scala` game—from concept to release—during a 17-day game jam"
-                , markedString "With `Forks in the Road`, I’m making a Rails + `React` web app that helps users make decisions via probability-based value estimation"
-                , markedString "With `My Portfolio and Resume`, I turned my simple sketches into multi-element, animated `SVG` illustrations"
+                (markedString "I’m in software because I like turning rough ideas into working systems:")
+                [ markedString "At `InventoryFlow`, I’m building data ingestion and normalization in `Rust` across dozens of suppliers and millions of parts"
+                , markedString "At `Nobie`, I built cell-based Excel-parity spreadsheet rendering (`wgpu`) and PDF printing in `Rust`, plus core Excel add-in systems"
+                , markedString "At `Census`, I delivered full-stack Reverse ETL features in `TypeScript`, `Vue`, and `Ruby on Rails`, plus a Next.js demo site that helped win deals"
+                , markedString "At `Meya` and `Sonova`, I built a multi-tenant `AI` chatbot platform (`Python`/`TypeScript`) and `C#` hearing instrument manufacturing software"
+                , markedString "In `Pentagram`, `Off-Grid Orcs`, and `My Portfolio and Resume`, I build personal software from programming languages to games and animated `SVG`s"
                 ]
 
         learning =
             MindsetsItemData
                 "learning"
-                (markedString "My curiosity and my passion for `improving` my work motivate me to always continue learning:")
-                [ markedString "At `Meya`, I learned how to put my web dev skills into action at a large scale SaaS platform and picked up many new technologies along th way"
-                , markedString "At `Sonova`, I learned the keys to effective communication in a large, geographically-distributed organization"
-                , markedString "In `Forks in the Road`, I learned how to use JWT authentication for an API-only Rails app"
-                , markedString "In `Off-Grid Orcs`, I learned how to apply a `functional programming` architecture to a real-time `Scala` strategy game"
-                , markedString "In `Yomikata`, I learned how to use multiple processes and `threads` in C++, to give a smooth user experience while loading images"
+                (markedString "I treat picking up unfamiliar stacks and domains as part of the job:")
+                [ markedString "At `InventoryFlow`, I ramped up on data pipeline design and powersports-domain data quality assessment"
+                , markedString "At `Nobie`, I went deep on `Rust` rendering (`wgpu`), `Buck2`, `Nix`, and remote build execution on `Kubernetes`"
+                , markedString "At `Census`, I picked up `Ruby on Rails` and `Vue` while leading frontend modernization across a large codebase"
+                , markedString "At `Meya`, I took web development skills to a large-scale SaaS platform on `Google Cloud Platform`"
+                , markedString "At `Sonova`, I learned effective communication across a large, geographically-distributed organization"
                 ]
 
         teaching =
             MindsetsItemData
                 "teaching"
-                (markedString "I help others learn by breaking complex topics down into pieces that they understand:")
-                [ markedString "At `Meya`, I onboarded other developers to our `React` and `Flutter` chat SDKs, and provided mentoring throughout projects (including `code review`)"
-                , markedString "At `Sonova`, I used my knowledge of related business and software systems to teach others how to avoid bugs and perform more thorough `testing`"
-                , markedString "At `Sonova`, I used code reviews as teaching opportunities, to help my teammates improve their `C#` code maintainability"
-                , markedString "At `NexJ Systems` with bugfix `pair programming`, I taught my partner to see the causes and effects that I saw"
-                , markedString "As a volunteer makerspace assistant, I taught kids the skills required to succeed at (and enjoy) each maker activity"
+                (markedString "I help teammates ramp up by breaking complex systems down into clear, actionable pieces:")
+                [ markedString "At `Census`, I introduced `Vue` 3 best practices to developers across the company, and mentored teammates through consistent architecture and code review"
+                , markedString "At `Meya`, I onboarded external developers to our `React` and Flutter chat SDKs"
+                , markedString "At `Sonova`, I used business and system context to help teammates avoid bugs, write better `testing`, and improve `C#` maintainability"
+                , markedString "At `NexJ Systems`, I used bugfix pair programming to walk my partner through root causes and effects"
+                , markedString "As a volunteer makerspace assistant, I taught kids the skills needed to complete each maker activity"
                 ]
 
         analyzing =
             MindsetsItemData
                 "analyzing"
-                (markedString "At `Sonova`, my team often encountered questions that could only be answered by analyzing production data. Using a combination of `SQL` and Excel,")
-                [ markedString "I researched the value of maintaining software solutions vs. the cost of setting up manual workarounds"
-                , markedString "I investigated the hardware component causes of firmware bugs"
-                , markedString "I communicated my findings using easy-to-understand tables, charts, and summaries"
-                , markedString "I created reports and internal tools to help others carry out their own analysis tasks"
-                , markedString "I expanded `testing` coverage using real-world test cases"
+                (markedString "When questions can’t be answered by reading code alone, I turn to data and query plans:")
+                [ markedString "At `InventoryFlow`, I use `AI` and internal reporting dashboards to explore DuckDB catalog data, assess data quality, and debug dataset anomalies"
+                , markedString "At `Census`, I analyzed `PostgreSQL` query plans to eliminate `Ruby on Rails` N+1 bottlenecks masked by brittle `Redis` caching"
+                , markedString "At `Sonova`, I paired `SQL` and Excel to investigate firmware bugs, weigh software solutions against manual workarounds, and share concise summaries"
+                , markedString "At `Sonova`, I built internal reporting tools and expanded `testing` coverage using real-world production cases"
                 ]
 
         coordinating =
             MindsetsItemData
                 "coordinating"
-                (markedString "As a Senior Software Developer at `Sonova`, I helped keep everyone on the same page:")
-                [ markedString "I worked with developers, QA, and project management to coordinate software release milestones"
-                , markedString "I worked on-site with production managers to negotiate and coordinate custom software solutions"
-                , markedString "I worked with developers and technical support to coordinate patch releases"
-                , markedString "I clearly documented all findings, discussions, action items, and status information in our issue tracking system"
-                , markedString "I used a custom spreadsheet plus reports from our issue tracking system to manage and communicate timelines"
+                (markedString "I keep cross-team work moving by aligning scope, documenting decisions, and tracking timelines clearly:")
+                [ markedString "At `Census`, I led cross-team internal initiatives—CloudFront asset migration, Webpack to Vite, and incremental strict `TypeScript` rollout"
+                , markedString "At `Sonova`, I coordinated release milestones and patch releases across developers, QA, technical support, and project management"
+                , markedString "At `Sonova`, I worked on-site with production managers to negotiate and scope custom manufacturing software solutions"
+                , markedString "At `Sonova`, I documented findings, action items, and status in our issue tracker alongside custom timeline reports"
                 ]
 
         improving =
             MindsetsItemData
                 "improving"
-                (markedString "When I work on a project, I always look for potential improvements that have good cost/benefit value:")
-                [ markedString "At `Meya`, I incorporated team feedback at all stages to improve my projects: from kickoff to demos, to `code review`"
-                , markedString "Also at `Meya`, I continually improved our internal developer tools and our `continuous integration & deployment` processes based"
-                , markedString "At `Sonova`, I listened for pain points in our daily work, and led improvements to development and QA team processes"
-                , markedString "In `Ultra Rainbow Bake Sale`, I listened to player feedback, and created dynamic hints to improve the experience for new players"
+                (markedString "On any project, I look for high-leverage improvements to build speed, reliability, and team workflow:")
+                [ markedString "At `InventoryFlow`, I manage data catalog build performance and architecture using DAG parallelism and streaming execution"
+                , markedString "At `Nobie`, I migrated local and CI builds from Cargo to `Buck2` with remote execution and built dev-agent skills for `testing`, PR delivery, and Sentry triage"
+                , markedString "At `Census`, I fixed a defective blue/green frontend asset setup with CloudFront and modernized the frontend dev stack (`Vue`, Vite, strict `TypeScript`)"
+                , markedString "At `Meya` and `Sonova`, I continuously improved internal developer tools, `continuous integration & deployment`, and development/QA team processes"
                 ]
     in
     { id = "mindsets"
     , name = "Mindsets"
     , portfolioIconBackground = .eye
     , detailsNoun = "mindset"
-    , portfolioIntro =
-        "Because I see building software as more than just writing code, I use all of these mindsets as I work:"
     , making = making
     , learning = learning
     , teaching = teaching
@@ -115,5 +111,4 @@ initMindsetsData =
         , coordinating
         , improving
         ]
-    , portfolioOutro = Nothing
     }

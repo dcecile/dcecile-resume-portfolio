@@ -1,8 +1,8 @@
 module View.Work exposing (viewWork)
 
 import Assets exposing (Assets)
-import Css exposing (Style, alignItems, batch, bold, center, color, em, flexWrap, fontSize, fontStyle, fontWeight, italic, justifyContent, marginBottom, marginTop, px, wrap)
-import CssShorthand exposing (displayFlexColumn, displayFlexRow, gap, marginRightLeft, paddingRightLeft, paddingTopBottom)
+import Css exposing (Style, alignItems, batch, bold, center, color, em, flexWrap, fontSize, fontStyle, fontWeight, italic, justifyContent, marginBottom, width, wrap)
+import CssShorthand exposing (displayFlexColumn, displayFlexRow, gap, marginRightLeft, noStyle, paddingRightLeft, paddingTopBottom)
 import Data exposing (Data)
 import Data.Work exposing (WorkItemData)
 import Html.Styled exposing (Html, a, div, styled, text)
@@ -35,11 +35,15 @@ viewItems isLarge items =
         style =
             [ displayFlexColumn
             , alignItems center
-            , breakpointPortfolioMedium
-                [ displayFlexRow
-                , flexWrap wrap
-                , justifyContent center
-                ]
+            , if isLarge then
+                noStyle
+
+              else
+                breakpointPortfolioMedium
+                    [ displayFlexRow
+                    , flexWrap wrap
+                    , justifyContent center
+                    ]
             , marginRightLeft <| em 0.5
             , marginBottom <| em 1.2
             , gap <| em 1.2
@@ -72,11 +76,10 @@ viewItem isLarge item =
 
         smallStyle =
             [ batch baseStyle
-            , marginTop <| px 8
-            , marginBottom <| px 16
             , paddingRightLeft <| em 1.5
             , breakpointPortfolioMedium
                 [ paddingRightLeft <| em 1.0
+                , width <| em 10.5
                 ]
             ]
 
